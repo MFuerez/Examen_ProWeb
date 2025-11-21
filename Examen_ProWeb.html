@@ -9,11 +9,12 @@
 <body>
     <div class="container">
         <h2>Registro de Usuario</h2>
-        <p class="instr">Completa todos los campos con tu información. Asegúrate de que los datos sean válidos antes de enviar.</p>
+        <p class="instr">Completa todos los campos de información por favor</p>
 
         <form id="regForm" novalidate>
+
             <label for="nombre">Nombre completo</label>
-            <input type="text" id="nombre" placeholder="Ej: Juan Pérez">
+            <input type="text" id="nombre" placeholder="Ej: Nombre Apellido">
             <div id="errNombre" class="error"></div>
 
             <label for="correo">Correo electrónico</label>
@@ -21,7 +22,7 @@
             <div id="errCorreo" class="error"></div>
 
             <label for="edad">Edad</label>
-            <input type="number" id="edad" placeholder="Ej: 25">
+            <input type="number" id="edad" placeholder="Ej: 25" min="18" max="99">
             <div id="errEdad" class="error"></div>
 
             <label for="lenguaje">Lenguaje de programación preferido</label>
@@ -30,7 +31,6 @@
                 <option value="JavaScript">JavaScript</option>
                 <option value="Python">Python</option>
                 <option value="Java">Java</option>
-                <option value="C#">C#</option>
                 <option value="C++">C++</option>
             </select>
             <div id="errLenguaje" class="error"></div>
